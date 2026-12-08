@@ -5,3 +5,10 @@ __pycache__/
 
 # Pair A: FairFace images
 pairA/data/
+
+# Pair A Phase II: embeddings (150 MB, rebuild with pairA/phase2/embed.py)
+pairA/phase2/results/image_embeds*.npy
+pairA/phase2/results/components*.npz
+pairA/phase2/results/head_parts.npz
+pairA/phase2/results/head_means.pt
+pairA/phase2/results/ablation_*.parquet
