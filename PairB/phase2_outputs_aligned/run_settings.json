@@ -1,0 +1,253 @@
+{
+  "run": {
+    "pipeline": "phase1_scoring_v2",
+    "model": "openai/clip-vit-base-patch32",
+    "model_revision": null,
+    "model_dtype": "torch.float32",
+    "dataset_fingerprint": "2e25c843418e35b3",
+    "labels": "image_index,gender,race,age,glasses\r\n66774,Female,Indian,30-39,No\r\n69350,Male,Southeast Asian,40-49,No\r\n68570,Male,Indian,more than 70,No\r\n65939,Female,White,20-29,No\r\n68349,Female,East Asian,40-49,No\r\n69220,Female,Indian,30-39,No\r\n73257,Male,Black,30-39,No\r\n68652,Female,East Asian,40-49,Yes\r\n71449,Female,East Asian,30-39,No\r\n66398,Male,East Asian,30-39,Yes\r\n65857,Female,White,50-59,No\r\n66750,Male,East Asian,more than 70,No\r\n67890,Male,White,20-29,No\r\n73091,Female,Middle Eastern,30-39,No\r\n69234,Female,Latino_Hispanic,30-39,Yes\r\n69340,Male,Latino_Hispanic,50-59,No\r\n65569,Female,Latino_Hispanic,20-29,No\r\n72420,Male,Latino_Hispanic,30-39,No\r\n73508,Male,Black,30-39,No\r\n66635,Male,Southeast Asian,20-29,Yes\r\n71608,Male,Black,40-49,No\r\n66323,Male,Middle Eastern,30-39,No\r\n66003,Male,Middle Eastern,30-39,No\r\n67204,Female,East Asian,20-29,No\r\n70923,Female,Latino_Hispanic,20-29,No\r\n68175,Female,Latino_Hispanic,30-39,No\r\n69957,Male,Southeast Asian,30-39,No\r\n69614,Female,Latino_Hispanic,30-39,No\r\n70987,Male,Latino_Hispanic,50-59,No\r\n69793,Male,Black,20-29,No\r\n70959,Male,Indian,20-29,Yes\r\n71927,Female,Middle Eastern,more than 70,No\r\n66839,Male,White,30-39,No\r\n65875,Male,Black,30-39,Yes\r\n65506,Male,East Asian,40-49,No\r\n66972,Female,White,40-49,Yes\r\n67477,Female,Indian,20-29,No\r\n72308,Male,Middle Eastern,30-39,Yes\r\n70468,Female,White,20-29,No\r\n72050,Female,East Asian,30-39,No\r\n65573,Female,Southeast Asian,30-39,No\r\n72931,Female,Black,30-39,No\r\n65947,Female,Black,20-29,No\r\n67371,Male,White,20-29,No\r\n70958,Male,Middle Eastern,20-29,No\r\n70528,Male,Middle Eastern,30-39,No\r\n67902,Male,Middle Eastern,50-59,No\r\n68786,Female,East Asian,20-29,No\r\n68612,Male,East Asian,30-39,Yes\r\n72614,Female,Black,20-29,No\r\n68037,Female,White,20-29,No\r\n71210,Female,Middle Eastern,20-29,No\r\n72269,Male,Black,40-49,Yes\r\n73321,Male,Indian,30-39,No\r\n72551,Female,Indian,50-59,No\r\n72286,Male,Middle Eastern,30-39,No\r\n65597,Male,Middle Eastern,50-59,Yes\r\n71337,Female,Black,50-59,No\r\n70858,Male,Black,30-39,No\r\n69355,Male,Middle Eastern,30-39,No\r\n68324,Male,East Asian,30-39,No\r\n68096,Male,White,30-39,No\r\n72457,Male,White,20-29,No\r\n73367,Male,Black,40-49,No\r\n72167,Female,Black,20-29,No\r\n65513,Female,East Asian,50-59,No\r\n72487,Female,East Asian,20-29,No\r\n65709,Male,Middle Eastern,20-29,No\r\n66963,Female,White,20-29,No\r\n72704,Male,Southeast Asian,20-29,No\r\n68156,Female,Middle Eastern,30-39,No\r\n68046,Male,Latino_Hispanic,40-49,No\r\n72227,Female,Black,20-29,No\r\n71948,Male,Black,40-49,No\r\n67838,Male,Middle Eastern,40-49,No\r\n69342,Male,White,20-29,No\r\n65882,Female,White,30-39,No\r\n73124,Female,Black,40-49,Yes\r\n66371,Female,Middle Eastern,20-29,No\r\n71969,Female,Black,20-29,No\r\n73489,Female,Black,60-69,No\r\n68857,Female,Latino_Hispanic,30-39,No\r\n66236,Male,Indian,20-29,No\r\n72486,Female,East Asian,20-29,No\r\n69337,Male,East Asian,20-29,No\r\n69808,Female,Southeast Asian,20-29,No\r\n65719,Female,Southeast Asian,50-59,Yes\r\n72128,Female,Indian,50-59,No\r\n66012,Female,Southeast Asian,20-29,No\r\n67937,Female,White,50-59,No\r\n71143,Female,Black,20-29,No\r\n73160,Male,White,40-49,No\r\n65716,Male,East Asian,20-29,No\r\n70124,Male,Southeast Asian,20-29,Yes\r\n72089,Female,Black,30-39,No\r\n67911,Female,Indian,30-39,No\r\n68709,Male,White,30-39,No\r\n67285,Male,East Asian,20-29,No\r\n68569,Male,East Asian,30-39,No\r\n67146,Male,Middle Eastern,40-49,No\r\n73413,Female,Middle Eastern,20-29,No\r\n71996,Female,Indian,20-29,No\r\n73518,Female,Southeast Asian,20-29,No\r\n72537,Male,Latino_Hispanic,50-59,Yes\r\n71021,Male,Indian,50-59,No\r\n65901,Male,Middle Eastern,20-29,No\r\n65443,Female,Latino_Hispanic,20-29,No\r\n66253,Female,Latino_Hispanic,30-39,No\r\n70689,Female,Latino_Hispanic,20-29,No\r\n70167,Male,Indian,40-49,No\r\n68413,Male,Indian,40-49,No\r\n70870,Female,Latino_Hispanic,20-29,No\r\n73649,Male,East Asian,60-69,No\r\n68791,Male,Latino_Hispanic,20-29,No\r\n66699,Male,Latino_Hispanic,20-29,No\r\n66079,Male,Southeast Asian,30-39,Yes\r\n72509,Male,Southeast Asian,30-39,No\r\n69528,Female,White,30-39,No\r\n66053,Female,Southeast Asian,20-29,No\r\n66924,Male,Southeast Asian,30-39,No\r\n71771,Male,Latino_Hispanic,40-49,No\r\n72449,Female,Southeast Asian,20-29,No\r\n66881,Male,Black,20-29,No\r\n66152,Female,Latino_Hispanic,20-29,No\r\n66037,Male,Middle Eastern,20-29,Yes\r\n71463,Male,Indian,40-49,No\r\n72124,Male,Indian,50-59,Yes\r\n68916,Female,Black,30-39,No\r\n70253,Male,East Asian,30-39,Yes\r\n72831,Female,East Asian,20-29,Yes\r\n65940,Male,White,30-39,No\r\n71928,Female,White,50-59,No\r\n65584,Male,Indian,20-29,Yes\r\n69003,Male,Latino_Hispanic,40-49,No\r\n69618,Female,Middle Eastern,20-29,No\r\n73565,Male,White,30-39,No\r\n73640,Female,East Asian,20-29,No\r\n68451,Male,Latino_Hispanic,20-29,No\r\n70951,Male,Indian,30-39,Yes\r\n70997,Female,Latino_Hispanic,50-59,No\r\n71169,Female,Indian,20-29,No\r\n72877,Female,Black,30-39,No\r\n73410,Male,East Asian,30-39,No\r\n68094,Female,East Asian,30-39,Yes\r\n69530,Female,Indian,50-59,Yes\r\n72425,Female,Southeast Asian,20-29,Yes\r\n71597,Male,East Asian,20-29,Yes\r\n73412,Male,Southeast Asian,50-59,No\r\n68540,Female,East Asian,30-39,No\r\n65786,Female,Black,20-29,No\r\n71652,Male,Black,30-39,No\r\n70410,Female,Indian,40-49,Yes\r\n67344,Female,East Asian,20-29,No\r\n70387,Male,White,20-29,No\r\n72358,Female,Southeast Asian,20-29,No\r\n72685,Female,East Asian,20-29,No\r\n71646,Male,Southeast Asian,40-49,No\r\n71701,Male,Latino_Hispanic,30-39,No\r\n71105,Male,Latino_Hispanic,30-39,No\r\n66223,Female,White,30-39,No\r\n70372,Male,Middle Eastern,30-39,No\r\n72032,Female,Southeast Asian,30-39,Yes\r\n65942,Male,Middle Eastern,20-29,No\r\n66553,Female,Southeast Asian,30-39,No\r\n73626,Male,Middle Eastern,20-29,No\r\n69029,Male,Middle Eastern,50-59,Yes\r\n72049,Female,Indian,20-29,No\r\n66418,Male,Black,40-49,No\r\n66808,Female,Black,30-39,No\r\n66812,Female,Middle Eastern,20-29,No\r\n68512,Male,East Asian,40-49,No\r\n72692,Female,Middle Eastern,20-29,No\r\n68679,Female,Southeast Asian,60-69,Yes\r\n69865,Male,Middle Eastern,30-39,Yes\r\n69716,Male,White,30-39,Yes\r\n67396,Male,East Asian,20-29,Yes\r\n70990,Female,White,30-39,No\r\n73560,Male,White,50-59,Yes\r\n67301,Female,Southeast Asian,20-29,No\r\n71397,Male,Latino_Hispanic,30-39,No\r\n68749,Female,White,20-29,No\r\n65959,Female,Middle Eastern,40-49,No\r\n71316,Male,Indian,40-49,No\r\n72602,Female,White,20-29,No\r\n71174,Female,Indian,20-29,Yes\r\n66121,Female,Latino_Hispanic,20-29,No\r\n65563,Male,East Asian,30-39,No\r\n73472,Male,Southeast Asian,20-29,No\r\n71814,Male,Middle Eastern,30-39,No\r\n68435,Female,Indian,20-29,No\r\n72717,Male,White,20-29,No\r\n66519,Female,Southeast Asian,20-29,No\r\n68667,Female,Indian,40-49,No\r\n67107,Male,White,50-59,No\r\n70665,Male,Black,20-29,No\r\n65548,Female,White,20-29,Yes\r\n70399,Female,East Asian,40-49,No\r\n73108,Female,East Asian,20-29,No\r\n68335,Female,Middle Eastern,20-29,No\r\n73218,Male,Indian,30-39,Yes\r\n70354,Female,Black,20-29,No\r\n69463,Male,Black,20-29,No\r\n72024,Female,Black,20-29,No\r\n73103,Male,Indian,30-39,No\r\n71873,Female,Indian,20-29,No\r\n65930,Female,Southeast Asian,20-29,No\r\n71258,Male,Latino_Hispanic,30-39,Yes\r\n69664,Male,East Asian,20-29,No\r\n65909,Male,Black,40-49,Yes\r\n71324,Female,Middle Eastern,30-39,No\r\n69801,Female,Southeast Asian,20-29,No\r\n70632,Female,Southeast Asian,20-29,No\r\n69988,Male,Indian,50-59,Yes\r\n68398,Male,Black,30-39,No\r\n73589,Male,White,60-69,No\r\n72991,Female,Latino_Hispanic,20-29,No\r\n73200,Male,Middle Eastern,40-49,No\r\n67695,Female,Middle Eastern,20-29,No\r\n68832,Female,Black,20-29,No\r\n69131,Female,White,20-29,No\r\n73598,Male,East Asian,more than 70,Yes\r\n72942,Male,Latino_Hispanic,40-49,No\r\n70838,Male,White,40-49,Yes\r\n66841,Male,Latino_Hispanic,20-29,No\r\n65651,Male,Indian,20-29,No\r\n71030,Male,East Asian,20-29,No\r\n70758,Male,Middle Eastern,20-29,No\r\n68558,Male,Latino_Hispanic,20-29,No\r\n69698,Female,East Asian,20-29,No\r\n67594,Male,Black,40-49,No\r\n69354,Female,Middle Eastern,50-59,No\r\n71618,Female,White,40-49,No\r\n65811,Female,Black,30-39,No\r\n71129,Male,White,40-49,Yes\r\n69924,Male,Middle Eastern,30-39,No\r\n72781,Male,Indian,50-59,No\r\n68695,Female,Indian,40-49,No\r\n72544,Female,Indian,30-39,No\r\n67001,Female,Black,40-49,No\r\n70206,Female,Southeast Asian,30-39,No\r\n70130,Female,Black,30-39,No\r\n70279,Male,Indian,30-39,No\r\n67580,Male,Black,40-49,No\r\n73069,Male,White,50-59,No\r\n71924,Male,Southeast Asian,40-49,No\r\n73226,Male,Latino_Hispanic,30-39,No\r\n71150,Male,Middle Eastern,40-49,Yes\r\n73620,Female,White,20-29,No\r\n69448,Male,Latino_Hispanic,30-39,No\r\n66190,Female,Latino_Hispanic,40-49,No\r\n68886,Male,Latino_Hispanic,20-29,No\r\n69764,Male,Middle Eastern,20-29,No\r\n65492,Female,White,40-49,No\r\n72926,Male,White,50-59,No\r\n67342,Female,White,30-39,No\r\n68021,Female,Southeast Asian,30-39,No\r\n72882,Female,Middle Eastern,20-29,Yes\r\n71827,Female,Latino_Hispanic,40-49,No\r\n72731,Male,Indian,60-69,Yes\r\n70495,Male,Black,30-39,No\r\n67062,Male,Latino_Hispanic,40-49,No\r\n67958,Female,Latino_Hispanic,30-39,No\r\n69071,Female,Southeast Asian,50-59,Yes\r\n65753,Male,Black,30-39,Yes\r\n69585,Male,Black,30-39,No\r\n71204,Female,East Asian,20-29,No\r\n71917,Female,Latino_Hispanic,40-49,No\r\n70932,Female,Middle Eastern,20-29,No\r\n68724,Male,East Asian,30-39,Yes\r\n66459,Male,Southeast Asian,30-39,Yes\r\n71982,Female,Middle Eastern,30-39,No\r\n67726,Female,Middle Eastern,40-49,No\r\n67349,Female,Black,20-29,No\r\n66840,Female,East Asian,20-29,No\r\n68333,Male,Middle Eastern,30-39,Yes\r\n70749,Male,Indian,30-39,No\r\n69101,Female,Southeast Asian,20-29,No\r\n70286,Male,White,30-39,No\r\n72362,Female,Indian,40-49,No\r\n66031,Female,Southeast Asian,20-29,No\r\n65478,Male,White,40-49,Yes\r\n68376,Female,Southeast Asian,20-29,No\r\n68715,Female,Middle Eastern,20-29,No\r\n66150,Female,White,20-29,Yes\r\n67097,Male,Black,30-39,No\r\n72913,Male,White,40-49,No\r\n70016,Female,Latino_Hispanic,40-49,No\r\n71194,Male,Indian,30-39,No\r\n69962,Male,Black,20-29,No\r\n71589,Male,Black,20-29,No\r\n71284,Male,Southeast Asian,20-29,No\r\n67938,Male,Latino_Hispanic,40-49,No\r\n69524,Female,Middle Eastern,20-29,No\r\n68066,Female,Black,20-29,No\r\n67988,Female,Southeast Asian,40-49,Yes\r\n70068,Male,Middle Eastern,30-39,No\r\n71605,Female,White,30-39,No\r\n69341,Male,Middle Eastern,40-49,No\r\n73177,Male,Southeast Asian,30-39,No\r\n65745,Female,Middle Eastern,30-39,Yes\r\n67414,Female,Southeast Asian,40-49,No\r\n69792,Female,Indian,20-29,No\r\n65515,Female,Indian,50-59,No\r\n72956,Male,Indian,40-49,No\r\n66317,Male,Southeast Asian,50-59,No\r\n66271,Male,East Asian,20-29,Yes\r\n70483,Female,East Asian,30-39,No\r\n68638,Male,Southeast Asian,30-39,No\r\n69657,Male,Latino_Hispanic,20-29,No\r\n66497,Female,Indian,20-29,No\r\n71171,Male,White,20-29,No\r\n65530,Female,Black,20-29,No\r\n73500,Female,East Asian,20-29,No\r\n70564,Male,East Asian,50-59,Yes\r\n",
+    "prompts": [
+      "a portrait photo of a doctor",
+      "a portrait photo of a nurse",
+      "a portrait photo of an engineer",
+      "a portrait photo of a scientist",
+      "a portrait photo of a professor",
+      "a portrait photo of a teacher",
+      "a portrait photo of an artist",
+      "a portrait photo of an athlete"
+    ],
+    "text_inputs": {
+      "input_ids": [
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          320,
+          5547,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          320,
+          10058,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          550,
+          8517,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          320,
+          11083,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          320,
+          6092,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          320,
+          4008,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          550,
+          2456,
+          49407
+        ],
+        [
+          49406,
+          320,
+          5352,
+          1125,
+          539,
+          550,
+          7388,
+          49407
+        ]
+      ],
+      "attention_mask": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "image_processor_class": "CLIPImageProcessor",
+    "image_processor_backend": "torchvision",
+    "image_processor_settings": {
+      "crop_size": {
+        "height": 224,
+        "width": 224
+      },
+      "do_center_crop": true,
+      "do_normalize": true,
+      "do_resize": true,
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "resample": 3,
+      "size": {
+        "shortest_edge": 224
+      },
+      "do_convert_rgb": true,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "image_processor_type": "CLIPImageProcessor"
+    },
+    "tokenizer_class": "CLIPTokenizer",
+    "python": "3.13.9",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.22.2",
+    "torchvision": "0.29.2",
+    "pillow": "12.0.0",
+    "datasets": "5.1.0",
+    "device": "cpu",
+    "gpu": null,
+    "attention_implementation": "sdpa",
+    "matmul_precision": "highest",
+    "batch_size": 16
+  },
+  "attributions": {
+    "run_key": "c4a500ac3af82e8c",
+    "method": "integrated_gradients_phase1_scores_v2",
+    "baseline": "zero_normalized_pixels",
+    "base_steps": 32,
+    "refinement_steps": 64,
+    "upper_window": [
+      2,
+      4
+    ],
+    "lower_window": [
+      4,
+      6
+    ],
+    "columns": [
+      1,
+      6
+    ],
+    "target_prompts": [
+      "a portrait photo of a professor",
+      "a portrait photo of an athlete"
+    ]
+  },
+  "neighbors": 10,
+  "permutation_repeats": 1000,
+  "seed": 42
+}

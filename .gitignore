@@ -12,3 +12,5 @@ pairA/phase2/results/components*.npz
 pairA/phase2/results/head_parts.npz
 pairA/phase2/results/head_means.pt
 pairA/phase2/results/ablation_*.parquet
+
+*.npz

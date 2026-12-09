@@ -1,0 +1,7 @@
+glasses,variable_1,variable_2,n,spearman_r
+No,neighbor_glasses_pct,margin,257,0.4297443156749869
+No,neighbor_glasses_pct,ig_upper_minus_lower,257,0.12669242162204572
+No,ig_upper_minus_lower,occlusion_upper_minus_lower,257,0.35562180458782006
+Yes,neighbor_glasses_pct,margin,57,0.4924161827425267
+Yes,neighbor_glasses_pct,ig_upper_minus_lower,57,0.2677453441762094
+Yes,ig_upper_minus_lower,occlusion_upper_minus_lower,57,0.2846123930515945
